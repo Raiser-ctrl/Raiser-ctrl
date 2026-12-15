@@ -1,4 +1,4 @@
-### I'm Hafizh Alfaridzi 👋
+### I'm HEIJII
 
 Full-Stack Web Developer, Creative Technologist, and Digital Asset Creator based in Indonesia. I focus on building clean, functional web applications, AI-integrated systems, and programmatic 2D motion graphics.
 
