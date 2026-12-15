@@ -11,9 +11,7 @@
 </div>
 
 <p align="center">
-  <code>Bekasi, Indonesia</code> &nbsp;•&nbsp;
   <a href="https://smart-inventory-pantry-oven.vercel.app"><strong>PantryOven Live ↗</strong></a> &nbsp;•&nbsp;
-  <a href="https://llyodashar.gumroad.com"><strong>Gumroad Store ↗</strong></a>
 </p>
 
 ---
