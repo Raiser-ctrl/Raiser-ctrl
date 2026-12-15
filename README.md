@@ -82,14 +82,3 @@
 | **AstroSains** | Programmatic 2D animated science & action explainer videos engineered with React components. | `Remotion` `React` `TypeScript` |
 
 ---
-
-### GitHub Overview & Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raiser-ctrl&bg_color=09090b&color=a1a1aa&line=fafafa&point=38bdf8&area=true&hide_border=true" width="100%" alt="HEIJII Contribution Graph" />
-</div>
-
-<!-- Animated Wave Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:27272a,50:18181b,100:09090b&height=100&section=footer" width="100%" alt="HEIJII Footer Banner" />
-</div>
