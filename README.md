@@ -39,10 +39,3 @@ Full-Stack Web Developer, Creative Technologist, and Digital Asset Creator based
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
 
 ---
-
-### GitHub Overview
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raiser-ctrl&show_icons=true&theme=zinc_dark&hide_border=true&bg_color=09090b&title_color=fafafa&icon_color=a1a1aa&text_color=a1a1aa" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raiser-ctrl&layout=compact&theme=zinc_dark&hide_border=true&bg_color=09090b&title_color=fafafa&text_color=a1a1aa" height="150" alt="Top Languages" />
-</p>
