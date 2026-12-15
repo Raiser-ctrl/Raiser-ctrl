@@ -4,7 +4,6 @@ Full-Stack Web Developer, Creative Technologist, and Digital Asset Creator based
 
 - 🔭 Currently building **AstroSains** (programmatic 2D animated videos with **Remotion**) and crafting minimalist UI kits.
 - 🌱 Exploring AI/RAG pipelines, SaaS architecture, and clean UI/UX design systems.
-- 🎨 Publishing UI templates & digital assets on [Gumroad](https://llyodashar.gumroad.com).
 - 📫 Reach me out for freelance web development (Next.js / React / Tailwind CSS) or collaborations!
 
 ---
